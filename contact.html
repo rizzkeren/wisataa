@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Design Replica</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- Reset & Base Styles --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .contact {
+            font-family: 'Roboto', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #fff;
+        }
+
+        /* --- Variables --- */
+        :root {
+            --primary-orange: #ff6b35; /* Warna oranye sesuai gambar */
+            --text-grey: #999;
+            --footer-bg: #0b1320; /* Warna biru gelap footer */
+        }
+
+        /* --- Header / Hero Section --- */
+        .hero-contact {
+            position: relative;
+            height: 60vh; /* Tinggi header */
+            min-height: 400px;
+            background-image: url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=2000&auto=format&fit=crop'); /* Gambar kota placeholder */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        /* Overlay gelap di atas gambar */
+        .hero-contact::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(44, 62, 80, 0.75); /* Warna overlay biru/abu gelap */
+        }
+
+        .hero-contact-content {
+            position: relative;
+            z-index: 1;
+            max-width: 700px;
+            padding: 0 20px;
+        }
+
+        .hero-contact-content h1 {
+            font-size: 3rem;
+            color: var(--primary-orange);
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Titik-titik dekorasi di bawah judul */
+        .divider-dots {
+            color: #ccc;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            letter-spacing: 5px;
+        }
+
+        .hero-contact p {
+            font-size: 1.1rem;
+            font-weight: 300;
+        }
+
+        /* --- Contact Info Cards --- */
+        .contact-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cards-container-contact {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .card-contact {
+            flex: 1;
+            min-width: 280px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card-contact-icon {
+            font-size: 3rem;
+            color: var(--primary-orange);
+            margin-bottom: 20px;
+        }
+
+        .card-contact h3 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            color: #555;
+            letter-spacing: 1px;
+        }
+
+        .card-contact p.desc {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+
+        .card-contact .highlight {
+            color: var(--primary-orange);
+            font-weight: 700;
+            font-size: 1rem;
+            display: block;
+           text-decoration: none;
+        }
+
+        /* --- Map Section --- */
+        .map-container {
+            width: 100%;
+            height: 450px;
+            background-color: #eee;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            filter: grayscale(10%); /* Sedikit efek pudar agar mirip */
+        }
+
+        /* --- Footer --- */
+        .ft-contact-contact {
+            background-color: var(--footer-bg);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .social-icons-contact {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-btn-contact {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background-color: #2c3e50; /* Warna lingkaran ikon */
+            color: #aaa;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 1.2rem;
+        }
+
+        .social-btn-contact:hover {
+            background-color: var(--primary-orange);
+            color: white;
+        }
+
+        /* --- Responsive Tweaks --- */
+        @media (max-width: 768px) {
+            .hero-contact-content h1 {
+                font-size: 2.5rem;
+            }
+            .cards-container-contact {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body class="contact">
+
+    <header class="hero-contact">
+        <div class="hero-contact-content">
+            <h1>Contact Us</h1>
+            <div class="divider-dots">......</div>
+            <p>Need an expert? You are more than welcomed to leave your contact info and we will be in touch shortly</p>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="cards-container-contact">
+            
+            <div class="card-contact">
+                <div class="card-contact-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h3>Visit Us</h3>
+                <p class="desc">Lorem ipsum dolor sit amet, cones ctetur adipiscing elit dusch solli citudin arcu non rutrum</p>
+                <a class="highlight" href="https://maps.app.goo.gl/CAZK5yXwcF7Bo57i8"><span >Jl. Bauksit No.8</span></a>
+            </div>
+
+            <div class="card-contact">
+                <div class="card-contact-icon">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3>Call Us</h3>
+                <p class="desc">Lorem ipsum dolor sit amet, cones ctetur adipiscing elit dusch solli citudin arcu non rutrum</p>
+                <a class="highlight" href="https://Wa.me/+6285143007290"><span >+62 851 4300 7290</span></a>
+            </div>
+
+            <div class="card-contact">
+                <div class="card-contact-icon">
+                    <i class="far fa-envelope"></i>
+                </div>
+                <h3>Contact Us</h3>
+                <p class="desc">Lorem ipsum dolor sit amet, cones ctetur adipiscing elit dusch solli citudin arcu non rutrum</p>
+                <a class="highlight" href="https://zammmatcha@gmail.com"><span>zammmatcha@gmail.com</span></a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3951.4254465926724!2d112.6456231!3d-7.954909699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd629b66e1b86ab%3A0x992b0d5342d30841!2sJl.%20Bauksit%20No.8%2C%20Purwantoro%2C%20Kec.%20Blimbing%2C%20Kota%20Malang%2C%20Jawa%20Timur%2065126!5e0!3m2!1sid!2sid!4v1764759623026!5m2!1sid!2sid"
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <footer class="ft-contact-contact">
+        <div class="social-icons-contact">
+            <a href="#" class="social-btn-contact"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn-contact"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-btn-contact"><i class="fab fa-google-plus-g"></i></a>
+            <a href="#" class="social-btn-contact"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-btn-contact"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>

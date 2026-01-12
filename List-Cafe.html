@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinasi Wisata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+    <div class="logo">
+      <img class="gambar-nav" src="img/Malang.jpg" alt="1">
+      <a href="index.html">Malang Raya</a>
+    </div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="List-Wisata.html">Wisata</a></li>
+      <li><a href="List-Cafe.html">Cafe</a></li>
+      <li><a href="contact.html">Kontak</a></li>
+    </ul>
+    <input type="checkbox" id="login-toggle">
+
+    <label for="login-toggle" class="btn-trigger">
+      Login / Sign In
+    </label>
+
+    <div class="modal-overlay">
+      <label for="login-toggle" class="close-overlay-click"
+        style="position:absolute; width:100%; height:100%; cursor:default;"></label>
+
+      <div class="modal-content">
+        <label for="login-toggle" class="close-btn">&times;</label>
+
+        <h2>Selamat Datang</h2>
+        <form>
+          <div class="input-group">
+            <input type="email" placeholder="Email Address" required>
+          </div>
+          <div class="input-group">
+            <input type="password" placeholder="Password" required>
+          </div>
+          <button type="submit" class="btn-submit">Masuk</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <section class="travel-header">
+    <span class="sub-title">Top Destination</span>
+    <h1 style="color: aliceblue;">Let's Explore Your Dream <br> Destination Here!</h1>
+    <p>Kami merekomendasikan destinasi populer setiap minggu untuk anda <br>
+      agar Anda tidak perlu khawatir tentang tujuan liburan impian Anda Di Kota Malang yang indah ini.</p>
+  </section>
+
+  <section class="destinations-container">
+    <input type="radio" name="search" id="reset" checked>
+    <input type="radio" name="search" id="filter-panderman">
+    <input type="radio" name="search" id="filter-kelud">
+    <input type="radio" name="search" id="filter-semeru">
+    <input type="radio" name="search" id="filter-kawi">
+
+    <div class="container-wisata">
+      <div class="search-wrapper">
+        <div class="search-title">4 TOP CAFE DI MALANG RAYA</div>
+        <div class="keywords">
+          <label for="reset" class="tag all">Tampilkan Semua</label>
+          <label for="filter-panderman" class="tag">CRITASENA</label>
+          <label for="filter-kelud" class="tag">KOPI ABAH</label>
+          <label for="filter-semeru" class="tag">URBAN STARLET</label>
+          <label for="filter-kawi" class="tag">NOGO KELING</label>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="dest-grid">
+          <div class="dest-card topic-panderman">
+            <div class="dest-img-box">
+              <img src="img/CRITASENA.jpg" alt="CRITASENA">
+              <span class="rating">★ 4.0</span>
+            </div>
+            <div class="dest-info">
+              <h3>CRITASENA </h3>
+              <p class="location">📍 Kota Malang, Jawa Timur</p>
+              <div class="price-row">
+                <button class="price-val"><a href="CRITASENA.html">Continue</a></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="dest-card topic-kelud">
+            <div class="dest-img-box">
+              <img src="img/KOPI-ABAH.png" alt="KOPI-ABAH">
+              <span class="rating">★ 4.9</span>
+            </div>
+            <div class="dest-info">
+              <h3>KOPI ABAH</h3>
+              <p class="location">📍 Kota Malang, Jawa Timur</p>
+              <div class="price-row">
+                <button class="price-val"><a href="KOPI-ABAH.html">Continue</a></button>
+              </div>
+            </div>
+          </div>
+          <div class="dest-card topic-semeru">
+            <div class="dest-img-box">
+              <img src="img/Urban-Starlet.jpeg" alt="Urban-Starlet">
+              <span class="rating">★ 5.0</span>
+            </div>
+            <div class="dest-info">
+              <h3>Urban-Starlet</h3>
+              <p class="location">📍 Kab.Malang, Jawa Timur</p>
+              <div class="price-row">
+                <button class="price-val"><a href="URBAN-STARLET.html">Continue</a></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="dest-card topic-kawi">
+            <div class="dest-img-box">
+              <img src="img/Nogo-Keling.jpg" alt="Nogo Keling">
+              <span class="rating">★ 4.8</span>
+            </div>
+            <div class="dest-info">
+              <h3>NOGO KELING</h3>
+              <p class="location">📍 Kota Malang, Jawa Timur</p>
+              <div class="price-row">
+                <button class="price-val"><a href="NOGOKELING.html">Continue</a></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container-footer">
+      <div class="profile">
+        <div class="logo">
+          <img src="img/Malang.jpg" alt="logo" />
+          <a href="">Kota Malang</a>
+        </div>
+
+        <p style="color: white;">
+          Kafe: Fokus pada penyediaan makanan dan minuman dalam suasana santai.<br>
+          Wisata: Fokus pada penyediaan pengalaman rekreasi atau hiburan di lokasi tertentu.
+        </p>
+
+        <!-- Social Media -->
+        <div class="social-media-container">
+          <div class="social-media">
+            <box-icon color="#fff" type="logo" name="instagram"><img src="img/Ig.png" class="GG" alt=""></box-icon>
+          </div>
+          <div class="social-media">
+            <box-icon color="#fff" name="youtube" type="logo"><img src="img/Yt.png" style="width: 35px; height: 35px;"
+                alt=""></box-icon>
+          </div>
+          <div class="social-media">
+            <box-icon color="#fff" name="facebook-circle" type="logo"><img src="img/Fb.png"
+                style="width: 35px; height: 35px;" alt=""></box-icon>
+          </div>
+          <div class="social-media">
+            <box-icon color="#fff" type="logo" name="tiktok"><img src="img/Tt.png" style="width: 32px; height: 32px;"
+                alt=""></box-icon>
+          </div>
+        </div>
+      </div>
+
+      <div class="link-container">
+        <div class="Wisata-footer">
+          <h1>Wisata</h1>
+          <ul>
+            <li>
+              <a href="#">Gunung Panderman</a>
+            </li>
+            <li>
+              <a href="#">Gunung Kelud</a>
+            </li>
+            <li>
+              <a href="#">Gunung Semeru</a>
+            </li>
+            <li>
+              <a href="#">Gunung Kawi</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="Cafe-footer">
+          <h1>Cafe</h1>
+          <ul>
+            <li>
+              <a href="#">Critasena</a>
+            </li>
+            <li>
+              <a href="#">Kopi ABAH</a>
+            </li>
+            <li>
+              <a href="#">Urban Starlet</a>
+            </li>
+            <li>
+              <a href="#">Nogo Keling</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="navigation">
+          <h1>Navigation</h1>
+          <ul>
+            <li>
+              <a href="#">Beranda</a>
+            </li>
+            <li>
+              <a href="#">Wisata</a>
+            </li>
+            <li>
+              <a href="#">Cafe</a>
+            </li>
+            <li>
+              <a href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

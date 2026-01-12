@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">
+      <img class="gambar-nav" src="img/Malang.jpg" alt="1">
+      <a href="index.html">Malang Raya</a>
+    </div>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="List-Wisata.html">Wisata</a></li>
+      <li><a href="List-Cafe.html">Cafe</a></li>
+      <li><a href="contact.html">Kontak</a></li>
+    </ul>
+    <input type="checkbox" id="login-toggle">
+
+    <label for="login-toggle" class="btn-trigger">
+      Login / Sign In
+    </label>
+
+    <div class="modal-overlay">
+      <label for="login-toggle" class="close-overlay-click"
+        style="position:absolute; width:100%; height:100%; cursor:default;"></label>
+
+      <div class="modal-content">
+        <label for="login-toggle" class="close-btn">&times;</label>
+
+        <h2>Selamat Datang</h2>
+        <form>
+          <div class="input-group">
+            <input type="email" placeholder="Email Address" required>
+          </div>
+          <div class="input-group">
+            <input type="password" placeholder="Password" required>
+          </div>
+          <button type="submit" class="btn-submit">Masuk</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <header class="Judul-header">
+    <div class="Isi-judul">
+      <h1>Explore Malang Raya</h1>
+      <p>Temukan keindahan alam tersembunyi dan tempat nongkrong terbaik <br>
+        yang ada di Malang Raya yang sangat indah khusus untukmu.</p>
+    </div>
+  </header>
+
+  <div class="slider-container-awal">
+    <h2 class="slider-title-awal">5 Macam-Macam Wisata Di Malang Raya.</h2>
+
+    <div class="slider-track-awal">
+
+      <div class="card-awal">
+        <img src="img/Panderman.jpg" alt="Panderman">
+        <div class="card-conten-awal">
+          <h1>Gunung Panderman</h1><br>
+          <p style="font-size: medium;">📍Kab.Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Kelud.jpg" alt="Kelud">
+        <div class="card-conten-awal">
+          <h1>Gunung Kelud</h1><br>
+          <p style="font-size: medium;">📍Malang Dan Blitar, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Semeru.jpg" alt="Semeru">
+        <div class="card-conten-awal">
+          <h1>Gunung Semeru</h1><br>
+          <p style="font-size: medium;">📍Kab. Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Kawi.jpg" alt="Kawi">
+        <div class="card-conten-awal">
+          <h1>Gunung Kawi</h1><br>
+          <p style="font-size: medium;">📍Kab. Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Jodipan.jpg" alt="Jodipan">
+        <div class="card-conten-awal">
+          <h1>Jodipan</h1><br>
+          <p style="font-size: medium;">📍Kota Malang, Jawa Timur</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-container-awal">
+    <h2 class="slider-title-awal">5 Macam-Macam Cafe Di Malang Raya.</h2>
+
+    <div class="slider-track-awal">
+
+      <div class="card-awal">
+        <img src="img/CRITASENA.jpg" alt="Critasena">
+        <div class="card-conten-awal">
+          <h1>CritaSena</h1><br>
+          <p style="font-size: medium;">📍Kota Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/KOPI-ABAH.png" alt="KOPI-ABAH">
+        <div class="card-conten-awal">
+          <h1>KOPI-ABAH</h1><br>
+          <p style="font-size: medium;">📍Kota Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Urban-Starlet.jpeg" alt="URBAN-STARLET">
+        <div class="card-conten-awal">
+          <h1>URBAN-STARLET</h1><br>
+          <p style="font-size: medium;">📍Kab. Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Nogo-Keling.jpg" alt="NOGO-KELING">
+        <div class="card-conten-awal">
+          <h1>NOGO-KELING</h1><br>
+          <p style="font-size: medium;">📍Kota Malang, Jawa Timur</p>
+        </div>
+      </div>
+
+      <div class="card-awal">
+        <img src="img/Ijes-Backyard.jpg" alt="Ijes Backyard">
+        <div class="card-conten-awal">
+          <h1>Ijes Backyard</h1><br>
+          <p style="font-size: medium;">📍Kota Malang, Jawa Timur</p>
+        </div>
+      </div>
+    </div>
+  </div><br><br><br><br>
+
+  <section class="category-section">
+    <div class="category-grid">
+
+      <div class="vertical-card" onclick="window.location.href='List-Wisata.html'">
+        <img src="img/Wisata.jpg" alt="Pantai Indah" class="card-bg">
+
+        <div class="card-overlay">
+          <span class="card-tag">Nature</span>
+          <h2>Wisata Alam</h2>
+          <p class="pengertian">
+            Mari tinggalkan rutinitas sejenak dan bergabunglah dalam petualangan yang akan menyegarkan jiwa dan
+            pikiranmu Di sini, keindahan alam yang memukau berpadu dengan ketenangan luar biasa, menciptakan pengalaman
+            tak terlupakan yang akan menghadirkan kebahagiaan dan energi baru untukmu.
+          </p>
+          <a href="List-Wisata.html" class="btn-pill">Explore Wisata</a>
+        </div>
+      </div>
+
+      <div class="vertical-card" onclick="window.location.href='List-Cafe.html'">
+        <img src="img/Cafe.jpg" alt="Cafe Aesthetic" class="card-bg">
+
+        <div class="card-overlay">
+          <span class="card-tag">Coffee</span>
+          <h2>Cafe</h2>
+          <p class="pengertian">
+            Pernahkah Anda merasa membutuhkan jeda sejenak dari hiruk pikuk kota? Sebuah tempat di mana waktu seolah
+            melambat, dan setiap tegukan membawa ketenangan? Kami mengundang Anda untuk merasakan pengalaman unik di
+            Malang, tempat perlindungan baru Anda di jantung kota Malang.
+          </p>
+          <a href="List-Cafe.html" class="btn-pill">Explore Cafe</a>
+        </div>
+      </div>
+
+    </div>
+  </section><br><br>
+
+  <footer>
+    <div class="container-footer">
+      <div class="profile">
+        <div class="logo">
+          <img src="img/Malang.jpg" alt="logo" />
+          <a href="">Kota Malang</a>
+        </div>
+
+        <p style="color: white;">
+          Kafe: Fokus pada penyediaan makanan dan minuman dalam suasana santai.<br>
+          Wisata: Fokus pada penyediaan pengalaman rekreasi atau hiburan di lokasi tertentu.
+        </p>
+
+        <!-- Social Media -->
+        <div class="social-media-container">
+          <div class="social-media">
+            <box-icon color="#fff" type="logo" name="instagram"><img src="img/Ig.png" class="GG" alt=""></box-icon>
+          </div>
+          <div class="social-media">
+            <box-icon color="#fff" name="youtube" type="logo"><img src="img/Yt.png" style="width: 35px; height: 35px;"
+                alt=""></box-icon>
+          </div>
+          <div class="social-media">
+            <box-icon color="#fff" name="facebook-circle" type="logo"><img src="img/Fb.png"
+                style="width: 35px; height: 35px;" alt=""></box-icon>
+          </div>
+          <div class="social-media">
+            <box-icon color="#fff" type="logo" name="tiktok"><img src="img/Tt.png" style="width: 32px; height: 32px;"
+                alt=""></box-icon>
+          </div>
+        </div>
+      </div>
+
+      <div class="link-container">
+        <div class="Wisata-footer">
+          <h1>Wisata</h1>
+          <ul>
+            <li>
+              <a href="Panderman.html">Gunung Panderman</a>
+            </li>
+            <li>
+              <a href="Kelud.html">Gunung Kelud</a>
+            </li>
+            <li>
+              <a href="Semeru.html">Gunung Semeru</a>
+            </li>
+            <li>
+              <a href="Kawi.html">Gunung Kawi</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="Cafe-footer">
+          <h1>Cafe</h1>
+          <ul>
+            <li>
+              <a href="CRITASENA.html">Critasena</a>
+            </li>
+            <li>
+              <a href="KOPI-ABAH.html">Kopi ABAH</a>
+            </li>
+            <li>
+              <a href="URBAN-STARLET.html">Urban Starlet</a>
+            </li>
+            <li>
+              <a href="NOGOKELING.html">Nogo Keling</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="navigation">
+          <h1>Navigation</h1>
+          <ul>
+            <li>
+              <a href="index.html">Beranda</a>
+            </li>
+            <li>
+              <a href="List-Wisata.html">Wisata</a>
+            </li>
+            <li>
+              <a href="List-Cafe.html">Cafe</a>
+            </li>
+            <li>
+              <a href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
